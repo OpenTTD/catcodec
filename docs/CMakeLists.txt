@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.16)
 
 install(FILES
 	${CMAKE_CURRENT_SOURCE_DIR}/catcodec.1
-	DESTINATION ${CMAKE_INSTALL_MANDIR}
+	DESTINATION ${CMAKE_INSTALL_MANDIR}/man1
 )
 
 install(FILES
