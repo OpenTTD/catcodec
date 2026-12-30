@@ -200,7 +200,8 @@ int main(int argc, char *argv[])
 		}
 
 		char sfo_file[1024];
-		strncpy(sfo_file, argv[2], sizeof(sfo_file));
+		sfo_file[sizeof(sfo_file) - 1] = '\0';
+		strncpy(sfo_file, argv[2], sizeof(sfo_file) - 1);
 		char *ext = strrchr(sfo_file, '.');
 		if (ext == NULL || strlen(ext) != 4 || strcasecmp(ext, ".cat") != 0) {
 			throw std::string("Unexpected extension; expected \".cat\"");
